@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+    <form method="post" action="/save">
+        <input type="text" name="saving_amount" placeholder="Saving amount">
+        <button>Saving</button>
+    </form>
+
+    <p>Total: {{ amount }}</p>
+
+    <hr>
+
+    {% if error %}
+        <h3 style="color:red;">{{ error }}</h3>
+    {% endif %}
+
+    {% for h in history %}
+        <p>{{ h }}</p>
+    {% endfor %}
+
+</body>
+</html>
